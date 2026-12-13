@@ -22,6 +22,8 @@ https://lumen.nnx.fyi
 1. Clone this repo, or just download the one `.lumen-theme.json` file you want.
 2. In Lumen's theme settings, import that file.
 
+..or alternatively, just tell Lumen to install a theme from this repo 😋
+
 Font names in the files are Google Fonts names, and Lumen fetches them by
 name, so there is nothing extra to install for the typefaces.
 
