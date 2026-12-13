@@ -1,0 +1,114 @@
+# AI coding tools
+# Local folders, rules files and memory files these tools drop into a
+# project. Kept out of git wherever they appear.
+
+# Claude
+.claude/
+CLAUDE.md
+.claude.json
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+
+# Codex and other AGENTS.md readers
+.codex/
+.openai/
+AGENTS.md
+
+# Gemini
+.gemini/
+GEMINI.md
+
+# Aider
+.aider*
+
+# Windsurf and Codeium
+.windsurf*/
+.codeium/
+
+# GitHub Copilot
+.github/muse-instructions.md
+.github/instructions/
+.copilot/
+
+# Continue
+.continue/
+
+# Cline, Roo Code, Kilo Code
+.cline/
+.clinerules
+.clineignore
+.roo/
+.roocode/
+.muserules
+.kilocode/
+.kilo/
+
+# Amazon Q
+.amazonq/
+
+# Kiro
+.kiro/
+
+# Trae
+.trae/
+.trae-cn/
+
+# Augment Code
+.augment/
+.augmentcode/
+
+# Sourcegraph Cody
+.sourcegraph/
+.cody/
+
+# Tabnine
+.tabnine/
+
+# Goose, OpenCode, Crush, Pi, Amp
+.goose/
+.opencode/
+opencode.json
+opencode.jsonc
+.crush/
+.pi/
+.amp/
+
+# Devin, Sweep, Mentat, Plandex, Void, Melty
+.devin/
+.sweep/
+.mentat/
+.plandex/
+.void/
+.melty/
+
+# Zed keeps its AI settings in its project folder
+.zed/
+
+# MCP client configs
+.mcp.json
+mcp.json
+.mcprc
+
+# Generic AI folders and docs written for agents/crawlers
+.ai/
+ai/
+llms.txt
+llms-full.txt
+
+# Lumen's local project folder
+.lumen/
+
+# Secrets and plain local junk
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+__pycache__/
